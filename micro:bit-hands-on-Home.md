@@ -32,7 +32,8 @@ micro:bitとの接続が切れている場合はオレンジ色の！アイコ�
 メニューバーから「ファイル」→「コンピューターから読み込む」を選択します。
 ![サンプルプロジェクト読み込み](https://github.com/mkx76/microbit_handson/blob/master/images/scratch30_manual/project_read_00.png?raw=true)
   
-予めダウンロードしたsb3ファイルを選択して「開く」ボタンを押します。
+予めダウンロードしたsb3ファイルを選択して「開く」ボタンを押します。  
+[ここ](https://github.com/mkx76/microbit_handson/tree/master/Scratch3)からダウンロード可能です。
 ![サンプルプロジェクト読み込み](https://github.com/mkx76/microbit_handson/blob/master/images/scratch30_manual/project_read_01.png?raw=true)
   
 作成済みのコードが表示されます。
