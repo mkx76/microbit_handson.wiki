@@ -1,6 +1,10 @@
 # micro:bit ハンズオン
 
 ## Scratch3.0 と micro:bit連携の準備
+以下のページにアクセスして環境(Windows or Mac)に合わせて必要なプログラムをインストールしましょう。  
+https://scratch.mit.edu/microbit  
+手順に従って Scratch3.0と連携するためのmicro:bit用プログラムを書き込みます。  
+これでmicro:bit側の準備は完了です。  
 
 ## Scratch3.0の使い方
 ### Scratch3.0 エディターの起動
